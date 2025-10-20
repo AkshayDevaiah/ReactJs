@@ -1,0 +1,31 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "React js project",
+  "scripts": {
+    "test": "jest",
+    "start":"parcel index.html",
+    "build":"parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AkshayDevaiah/ReactJs.git"
+  },
+  "keywords": [
+    "react"
+  ],
+  "author": "Akshay Devaiah",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AkshayDevaiah/ReactJs/issues"
+  },
+  "homepage": "https://github.com/AkshayDevaiah/ReactJs#readme",
+  "dependencies": {
+    "parcel": "^2.16.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "browsersList":[
+    "last 2 versions"
+  ]
+}

@@ -1,4 +1,8 @@
-const parent = React.createElement("h1", {}, "React JS");
-const root = ReactDOM.createRoot(document.getElementById('root'));
-console.log(parent);
-root.render(parent);
+import React from 'react';
+import ReactDOM from 'react-dom/client'
+
+const heading=React.createElement("h1",{},"REACT COURSE")
+
+const root =ReactDOM.createRoot(document.getElementById('root'))
+
+root.render(heading)
